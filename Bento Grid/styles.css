@@ -1,0 +1,240 @@
+@font-face {
+    font-family: "DM Sans";
+    src: url("./assets/fonts/DMSans-VariableFont_opsz,wght.ttf") format("truetype");
+    font-weight: 400 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "DM Sans";
+    src: url("./assets/fonts/DMSans-Italic-VariableFont_opsz,wght.ttf") format("truetype");
+    font-weight: 400 700;
+    font-style: italic;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #0d0d0d;
+    font-family: "DM Sans", sans-serif;
+    padding: 32px 16px;
+}
+
+.my-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    gap: 24px;
+}
+
+.card {
+    border-radius: 10px;
+    padding: 24px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card img {
+    max-width: 100%;
+    display: block;
+}
+
+.card h2 {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -1px;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+.enfasis {
+    font-style: italic;
+}
+
+.purple {
+    color: #7651dc;
+}
+
+.yellow {
+    color: #fdcb68;
+}
+
+/* Posiciones y colores de cada tarjeta */
+.card-1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 6;
+    background-color: #faeee2;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-1 h2 {
+    font-size: 34px;
+}
+
+.card-2 {
+    grid-column: 2 / 4;
+    grid-row: 1 / 5;
+    background-color: #7651dc;
+    color: #ffffff;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.card-2 h1 {
+    font-size: 52px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.card-2 img {
+    width: 180px;
+}
+
+.card-3 {
+    grid-column: 4 / 5;
+    grid-row: 1 / 8;
+    background-color: #dcd1fc;
+    gap: 16px;
+}
+
+.card-3 img {
+    width: 300px;
+    max-width: none;
+}
+
+.card-4 {
+    grid-column: 1 / 2;
+    grid-row: 6 / 11;
+    background-color: #fdcb68;
+    gap: 16px;
+}
+
+.card-4 h2 {
+    font-size: 34px;
+}
+
+.card-4 img {
+    width: 220px;
+}
+
+.card-5 {
+    grid-column: 2 / 3;
+    grid-row: 5 / 8;
+    background-color: #ffffff;
+    gap: 16px;
+}
+
+.card-5 img {
+    width: 300px;
+    max-width: none;
+}
+
+.card-6 {
+    grid-column: 3 / 4;
+    grid-row: 5 / 8;
+    background-color: #fdcb68;
+    gap: 16px;
+}
+
+.card-6 img {
+    width: 210px;
+    margin-bottom: -40px;
+}
+
+.card-7 {
+    grid-column: 2 / 3;
+    grid-row: 8 / 11;
+    background-color: #ffffff;
+}
+
+.card-7 .big-number {
+    font-size: 54px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.card-7 img {
+    width: 170px;
+}
+
+.card-8 {
+    grid-column: 3 / 5;
+    grid-row: 8 / 11;
+    background-color: #7651dc;
+    color: #ffffff;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.card-8 img {
+    width: 210px;
+}
+
+.card-8 h2 {
+    font-size: 34px;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    margin-top: 24px;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+/* Responsive para móvil */
+@media (max-width: 768px) {
+    .my-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .card {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .card-2 { order: 1; }
+    .card-5 { order: 2; }
+    .card-6 { order: 3; }
+    .card-3 { order: 4; }
+    .card-8 { order: 5; }
+    .card-7 { order: 6; }
+    .card-1 { order: 7; }
+    .card-4 { order: 8; }
+
+    .card-3 img,
+    .card-5 img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .card-6 img {
+        margin-bottom: -24px;
+        width: 210px;
+    }
+
+    .card-8 {
+        flex-direction: column;
+        text-align: center;
+    }
+}
