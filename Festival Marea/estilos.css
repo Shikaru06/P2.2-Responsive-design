@@ -1,0 +1,465 @@
+body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1;
+}
+
+.contenedor {
+  max-width: var(--ancho-contenedor);
+  margin: 0 auto;
+  width: 90%;
+}
+
+section {
+  padding: var(--espacio-8) 0;
+}
+
+.seccion__titulo {
+  font-size: var(--texto-2xl);
+  margin-bottom: var(--espacio-6);
+  text-align: center;
+}
+
+/*====================== BOTONES ====================== */
+.boton {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--espacio-2) var(--espacio-4);
+  border-radius: var(--radio-pildora);
+  font-weight: var(--peso-fuerte);
+}
+
+.boton--sol {
+  background-color: var(--color-sol);
+  color: var(--color-tinta);
+}
+.boton--sol:hover {
+  background-color: var(--color-coral);
+  color: var(--color-superficie);
+}
+
+.boton--ola {
+  background-color: var(--color-ola);
+  color: var(--color-superficie);
+}
+.boton--ola:hover {
+  background-color: var(--color-tinta);
+  color: var(--color-superficie);
+}
+
+.boton--borde {
+  color: var(--color-superficie);
+  border: var(--espacio-1) solid var(--color-superficie);
+}
+.boton--borde:hover {
+  background-color: var(--color-superficie);
+  color: var(--color-tinta);
+}
+
+.boton--oscuro {
+  background-color: var(--color-tinta);
+  color: var(--color-superficie);
+}
+.boton--oscuro:hover {
+  background-color: var(--color-tinta-suave);
+  color: var(--color-superficie);
+}
+
+/* ====================== 1. CABECERA====================== */
+.cabecera {
+  background-color: var(--color-superficie);
+  position: sticky;
+  top: 0;
+}
+
+.cabecera__interior {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: var(--alto-cabecera);
+}
+
+.logo {
+  font-size: var(--texto-xl);
+  font-weight: var(--peso-fuerte);
+}
+
+.menu__lista {
+  display: flex;
+  gap: var(--espacio-4);
+}
+
+.menu__enlace:hover {
+  color: var(--color-ola);
+}
+
+.cabecera__interior > .boton {
+  justify-self: end;
+}
+
+/* ====================== 2. HERO ====================== */
+
+.hero {
+  background-color: var(--color-tinta);
+  color: var(--color-superficie);
+}
+
+.hero__interior {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espacio-4);
+}
+
+.hero__titulo {
+  font-size: var(--texto-3xl);
+}
+
+.hero__texto {
+  font-size: var(--texto-l);
+  color: var(--color-borde);
+}
+
+.hero__acciones {
+  display: flex;
+  gap: var(--espacio-3);
+}
+
+/* ====================== 3. DATOS CLAVE ====================== */
+.datos {
+  background-color: var(--color-superficie);
+  padding: var(--espacio-6) 0;
+}
+
+.datos__lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--espacio-4);
+  text-align: center;
+}
+
+.dato {
+  display: flex;
+  flex-direction: column;
+}
+
+.dato__valor {
+  font-size: var(--texto-2xl);
+  color: var(--color-ola);
+  font-weight: var(--peso-fuerte);
+}
+
+/* ====================== 4. CARTEL ====================== */
+
+.cartel__rejilla {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--espacio-4);
+}
+
+.tarjeta {
+  background-color: var(--color-superficie);
+  border-radius: var(--radio-m);
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta:hover {
+  box-shadow: var(--sombra-fuerte);
+}
+
+.tarjeta__imagen {
+  padding-top: 60%;
+  background-color: var(--color-borde);
+}
+
+.tarjeta:nth-child(1) .tarjeta__imagen { background-color: var(--color-ola); }
+.tarjeta:nth-child(2) .tarjeta__imagen { background-color: var(--color-sol); }
+.tarjeta:nth-child(3) .tarjeta__imagen { background-color: var(--color-coral); }
+.tarjeta:nth-child(4) .tarjeta__imagen { background-color: var(--color-tinta-suave); }
+.tarjeta:nth-child(5) .tarjeta__imagen { background-color: var(--color-ola); }
+.tarjeta:nth-child(6) .tarjeta__imagen { background-color: var(--color-sol); }
+
+.tarjeta__cuerpo {
+  padding: var(--espacio-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-2);
+  flex-grow: 1;
+}
+
+.tarjeta__estilo {
+  font-size: var(--texto-s);
+  color: var(--color-ola);
+  font-weight: var(--peso-fuerte);
+}
+
+.tarjeta__boton {
+  margin-top: auto;
+}
+
+/* ====================== 5. ESCENARIOS ====================== */
+.escenarios {
+  background-color: var(--color-superficie);
+}
+
+.bloque {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-6);
+  margin-bottom: var(--espacio-6);
+}
+
+.bloque--inverso {
+  flex-direction: row-reverse;
+}
+
+.bloque__texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--espacio-3);
+}
+
+.bloque__titulo {
+  font-size: var(--texto-xl);
+}
+
+.bloque__visual {
+  flex: 1;
+  border-radius: var(--radio-m);
+  padding-top: 40%;
+}
+
+.bloque__visual--playa {
+  background-color: var(--color-ola);
+}
+
+.bloque__visual--pinar {
+  background-color: var(--color-sol);
+}
+
+/* ====================== 6. ENTRADAS ====================== */
+
+.planes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--espacio-4);
+}
+
+.plan {
+  background-color: var(--color-superficie);
+  padding: var(--espacio-5);
+  border-radius: var(--radio-m);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--espacio-3);
+}
+
+.plan:hover {
+  box-shadow: var(--sombra-fuerte);
+}
+
+.plan--destacado {
+  background-color: var(--color-tinta);
+  color: var(--color-superficie);
+}
+
+.plan__etiqueta {
+  background-color: var(--color-sol);
+  color: var(--color-tinta);
+  padding: var(--espacio-1) var(--espacio-3);
+  border-radius: var(--radio-pildora);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-fuerte);
+}
+
+.plan__precio {
+  font-size: var(--texto-3xl);
+  font-weight: var(--peso-fuerte);
+}
+
+.plan--destacado .plan__precio {
+  color: var(--color-sol);
+}
+
+.plan__lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-2);
+  margin-bottom: var(--espacio-4);
+}
+
+.plan__boton {
+  margin-top: auto;
+  width: 100%;
+}
+
+/* ====================== 7. PIE DE PÁGINA ======================*/
+.pie {
+  background-color: var(--color-tinta);
+  color: var(--color-superficie);
+  padding-top: var(--espacio-6);
+}
+
+.pie__interior {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: var(--espacio-5);
+  margin-bottom: var(--espacio-6);
+}
+
+.pie__columna {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-3);
+}
+
+.pie__titulo {
+  font-size: var(--texto-m);
+  color: var(--color-borde);
+}
+
+.pie__lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-2);
+}
+
+.pie__lista a:hover {
+  color: var(--color-sol);
+}
+
+.pie__legal {
+  border-top: 1px solid var(--color-tinta-suave);
+  padding: var(--espacio-3) 0;
+}
+
+.pie__legal-interior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--texto-s);
+  color: var(--color-borde);
+}
+
+.pie__legal-interior a:hover {
+  color: var(--color-superficie);
+}
+
+/* ====================== RESPONSIVE: TABLET (hasta 959px) ====================== */
+@media (max-width: 959px) {
+  section {
+    padding: var(--espacio-7) 0;
+  }
+
+  .cabecera__interior {
+    grid-template-columns: 1fr auto;
+    height: auto;
+    row-gap: var(--espacio-2);
+    padding: var(--espacio-2) 0;
+  }
+
+  .menu {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .menu__lista {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .dato__valor {
+    font-size: var(--texto-xl);
+  }
+
+  .cartel__rejilla {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bloque,
+  .bloque--inverso {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--espacio-4);
+  }
+
+  .bloque__texto,
+  .bloque__visual {
+    flex: none;
+  }
+
+  .planes {
+    grid-template-columns: 1fr;
+    max-width: 28rem;
+    margin: 0 auto;
+  }
+
+  .pie__interior {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pie__columna--marca {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ====================== RESPONSIVE: MÓVIL (hasta 639px) ====================== */
+@media (max-width: 639px) {
+  section {
+    padding: var(--espacio-6) 0;
+  }
+
+  .seccion__titulo {
+    font-size: var(--texto-xl);
+    margin-bottom: var(--espacio-5);
+  }
+
+  .hero {
+    text-align: center;
+  }
+
+  .hero__texto {
+    font-size: var(--texto-m);
+  }
+
+  .hero__acciones {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .datos__lista {
+    grid-template-columns: 1fr;
+  }
+
+  .cartel__rejilla {
+    grid-template-columns: 1fr;
+  }
+
+  .bloque__titulo {
+    font-size: var(--texto-l);
+  }
+
+  .bloque__visual {
+    padding-top: 50%;
+  }
+
+  .pie__interior {
+    grid-template-columns: 1fr;
+  }
+
+  .pie__legal-interior {
+    flex-direction: column;
+    gap: var(--espacio-2);
+    text-align: center;
+  }
+}
